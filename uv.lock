@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.11"
 
 [[package]]
@@ -171,11 +171,11 @@ wheels = [
 
 [[package]]
 name = "pokerkit"
-version = "0.7.6"
+version = "0.7.9"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/e3/46/8c962cfb9755d5637dfd780dcaef85df45f87057d688f209443e0dd2c8f5/pokerkit-0.7.6.tar.gz", hash = "sha256:f68e4fcc3ef8c19150c2540b69f39d24e62aa1e3ce2fe885440d0707ed62b15e", size = 110054, upload-time = "2026-09-17T22:21:36.668Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/80/cb/b25662d44c9f9dff448090344123b5c8849e12b5e6975ea3c5cc6313ff12/pokerkit-0.7.9.tar.gz", hash = "sha256:c42794b3337573a7451e5ccb5bdac108fae8f1a9c6642fb1bc1910022ef23600", size = 129920, upload-time = "2026-12-21T09:05:47.77Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/03/64/a74a41aed089328a66517dff1914d9601f5405774524b2b2d9dae0193b6b/pokerkit-0.7.6-py3-none-any.whl", hash = "sha256:57a77117ed702586f661649ec02755003ecef31744e65c2b9c234cb53539c338", size = 114226, upload-time = "2026-09-17T22:21:35.342Z" },
+    { url = "https://files.pythonhosted.org/packages/ed/50/cec2d0d74b1cc45365bf6ee6af34562355d3462887cb0e0addefb71f5a40/pokerkit-0.7.9-py3-none-any.whl", hash = "sha256:d50dcec16468852176dd7912d4c7e62a072cf22494463b32e1ea78db67231416", size = 135061, upload-time = "2026-12-21T09:05:46.361Z" },
 ]
 
 [[package]]
